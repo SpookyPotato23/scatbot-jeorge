@@ -1,0 +1,62 @@
+.loading,
+.welcome {
+  height: 100vh;
+  height: 100dvh;
+  display: grid;
+  place-items: center;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.welcome {
+  background: var(--card);
+  min-height: 390px;
+}
+.orb {
+  border-radius: 100%;
+  position: absolute;
+  z-index: -1;
+  background: var(--pale);
+}
+.orb.top {
+  width: clamp(230px, 43vmax, 650px);
+  aspect-ratio: 1;
+  top: -13vmax;
+  right: -12vmax;
+}
+.orb.bottom {
+  width: clamp(215px, 38vmax, 600px);
+  aspect-ratio: 1;
+  left: -12vmax;
+  bottom: -6vmax;
+  background: var(--tint);
+}
+.orb.small {
+  width: clamp(42px, 6vmax, 90px);
+  aspect-ratio: 1;
+  left: 30vmax;
+  bottom: 17vmax;
+}
+.identity {
+  display: grid;
+  justify-items: center;
+  gap: 18px;
+  margin-bottom: 10vh;
+}
+.identity img {
+  width: clamp(84px, 10vmax, 132px);
+}
+.identity h1 {
+  font-weight: 735;
+  letter-spacing: -0.058em;
+  font-size: clamp(34px, 5.4vmax, 72px);
+}
+.welcome .primary {
+  position: absolute;
+  width: min(88%, 380px);
+  bottom: calc(9vh + var(--safe));
+  height: 56px;
+  border-radius: 32px;
+  font-size: 17px;
+  gap: 12px;
+}
